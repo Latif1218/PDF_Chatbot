@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "page": 8,
+    "section": "1.5 The Machine Learning Workflow",
+    "label": "Figure 1.5.1",
+    "caption": "Figure 1.5.1. The iterative machine learning workflow. The test set is used only once, after all tuning is complete.",
+    "description": "The figure titled \"The iterative machine learning workflow\" is a flowchart illustrating the steps in a machine learning process. Here is a detailed description:\n\n1. **Nodes (Steps in the Workflow):**\n   - **Define problem**\n   - **Collect & clean data**\n   - **Engineer features**\n   - **Train model**\n   - **Evaluate on validation set**\n   - **Tune hyper-parameters**\n   - **Final test set check**\n   - **Deploy & monitor**\n\n2. **Flow and Connections:**\n   - The process starts at \"Define problem\" and moves sequentially through \"Collect & clean data,\" \"Engineer features,\" and \"Train model.\"\n   - From \"Train model,\" the flow splits into two paths:\n     - One path leads to \"Evaluate on validation set,\" which then connects to \"Tune hyper-parameters.\"\n     - The other path goes directly to \"Tune hyper-parameters.\"\n   - After \"Tune hyper-parameters,\" the flow returns to \"Train model,\" indicating an iterative loop for tuning.\n   - Once tuning is complete, the process moves to \"Final test set check.\"\n   - After the final test, the process proceeds to \"Deploy & monitor.\"\n   - There is an arrow labeled \"new data\" pointing from \"Deploy & monitor\" back to \"Collect & clean data,\" indicating a feedback loop for continuous improvement.\n\n3. **Annotations:**\n   - The caption notes that the test set is used only once, after all tuning is complete.\n\nThis flowchart visually represents the cyclical nature of machine learning development, emphasizing the iterative tuning and evaluation process before final deployment."
+  },
+  {
+    "id": 2,
+    "page": 12,
+    "section": "2.2 Probability and Uncertainty",
+    "label": "Figure 2.2.1",
+    "caption": "Figure 2.2.1. Left: Gaussian curves with different means and spreads. Right: contours of a two- dimensional Gaussian with strongly correlated features.",
+    "description": "Sure, here is a detailed description of Figure 2.2.1:\n\n### Left Plot: Univariate Gaussian Densities\n\n- **Title:** Univariate Gaussian densities\n- **Axes:**\n  - **X-axis:** Labeled as \\( x \\), ranging from -6 to 6.\n  - **Y-axis:** No label, ranging from 0.0 to 0.5, with increments of 0.1.\n- **Curves:**\n  - **Orange Curve:** Represents a Gaussian with \\( \\mu = 0, \\sigma = 1 \\).\n  - **Blue Curve:** Represents a Gaussian with \\( \\mu = 0, \\sigma = 2 \\).\n  - **Green Curve:** Represents a Gaussian with \\( \\mu = 2, \\sigma = 0.7 \\).\n- **Legend:** Located on the left side, indicating the mean (\\( \\mu \\)) and standard deviation (\\( \\sigma \\)) for each curve.\n\n### Right Plot: Bivariate Gaussian\n\n- **Title:** Bivariate Gaussian, \\( \\rho = 0.7 \\)\n- **Axes:**\n  - **X-axis:** Labeled as \\( x_1 \\), ranging from -3 to 3.\n  - **Y-axis:** Labeled as \\( x_2 \\), ranging from -3 to 3.\n- **Contours:**\n  - Depicts concentric ellipses representing the density of a two-dimensional Gaussian distribution.\n  - The contours are darker in the center, indicating higher density, and become lighter as they move outward.\n\nThis figure illustrates the properties of Gaussian distributions in both univariate and bivariate contexts, highlighting differences in mean, variance, and correlation."
+  },
+  {
+    "id": 3,
+    "page": 13,
+    "section": "2.3 Optimisation",
+    "label": "Figure 2.3.1",
+    "caption": "Figure 2.3.1. Gradient descent on a long, narrow valley. A modest learning rate (left) converges smoothly to the minimum (star); a large one (right) zig-zags across the valley.",
+    "description": "The figure consists of two contour plots, each illustrating the path of gradient descent in a long, narrow valley. \n\n**Left Plot:**\n- **Title:** Learning rate \\( \\eta = 0.1 \\)\n- **Axes:**\n  - \\( w_1 \\) axis ranging from -3 to 3\n  - \\( w_2 \\) axis ranging from -3 to 3\n- **Contours:** Blue contour lines representing the valley, with a star marking the minimum point.\n- **Path:** An orange line with arrows showing a smooth, converging path towards the star (minimum).\n\n**Right Plot:**\n- **Title:** Learning rate \\( \\eta = 0.6 \\)\n- **Axes:**\n  - \\( w_1 \\) axis ranging from -3 to 3\n  - \\( w_2 \\) axis ranging from -3 to 3\n- **Contours:** Blue contour lines similar to the left plot, with a star marking the minimum point.\n- **Path:** An orange line with arrows showing a zig-zagging path across the valley, indicating overshooting due to the larger learning rate.\n\nBoth plots visually demonstrate the effect of different learning rates on the convergence behavior of gradient descent."
+  },
+  {
+    "id": 4,
+    "page": 16,
+    "section": "3.2 Fitting by Least Squares",
+    "label": "Figure 3.2.1",
+    "caption": "Figure 3.2.1. A least-squares line fitted to 30 noisy observations. The dotted segments are residuals; the fitted line makes the sum of their squares as small as possible.",
+    "description": "The figure is a scatter plot with a fitted least-squares line. Here is a detailed description:\n\n- **Axes:**\n  - The x-axis is labeled \"Feature \\( x \\)\" and ranges from 0 to 10.\n  - The y-axis is labeled \"Target \\( y \\)\" and ranges from 0 to 25.\n\n- **Data Points:**\n  - There are 30 blue circular markers representing observations scattered around the plot.\n\n- **Fitted Line:**\n  - An orange line represents the least-squares fit with the equation \\( \\hat{y} = 1.91x + 3.43 \\).\n\n- **Residuals:**\n  - Dotted vertical segments connect each observation to the fitted line, representing residuals.\n\n- **Legend:**\n  - The legend in the top left corner includes:\n    - A blue circle labeled \"Observations.\"\n    - An orange line labeled \"Fit: \\( \\hat{y} = 1.91x + 3.43 \\).\"\n\nThis figure illustrates how the least-squares line minimizes the sum of the squared residuals for the given observations."
+  },
+  {
+    "id": 5,
+    "page": 17,
+    "section": "3.3 Flexibility, Underfitting and Overfitting",
+    "label": "Figure 3.3.1",
+    "caption": "Figure 3.3.1. Polynomial regression of increasing degree. The dashed curve is the true underlying pattern.",
+    "description": "The figure consists of three plots, each illustrating polynomial regression of different degrees on the same dataset. Here are the details:\n\n### General Features:\n- **Axes**: Each plot has an x-axis labeled \"x\" ranging from 0.0 to 1.0 and a y-axis labeled \"y\" ranging from -1 to 1.\n- **Data Points**: Blue dots represent the data points in each plot.\n\n### Individual Plots:\n\n1. **Left Plot (Degree 1 - Underfit)**:\n   - **Title**: \"Degree 1 (underfit)\"\n   - **Curve**: An orange line represents the polynomial regression of degree 1 (linear regression).\n   - **Dashed Line**: A gray dashed curve represents the true underlying pattern.\n\n2. **Middle Plot (Degree 3 - Good Fit)**:\n   - **Title**: \"Degree 3 (good fit)\"\n   - **Curve**: An orange curve represents the polynomial regression of degree 3.\n   - **Dashed Line**: A gray dashed curve represents the true underlying pattern.\n\n3. **Right Plot (Degree 12 - Overfit)**:\n   - **Title**: \"Degree 12 (overfit)\"\n   - **Curve**: An orange curve represents the polynomial regression of degree 12, showing high variability and passing through all data points.\n   - **Dashed Line**: A gray dashed curve represents the true underlying pattern.\n\n### Additional Notes:\n- The dashed curve in each plot is consistent, representing the true underlying pattern.\n- The complexity of the polynomial regression increases from left to right, illustrating underfitting, a good fit, and overfitting, respectively."
+  },
+  {
+    "id": 6,
+    "page": 18,
+    "section": "3.4 The Bias–Variance Trade-off",
+    "label": "Figure 3.4.1",
+    "caption": "Figure 3.4.1. As complexity grows, bias falls and variance rises. Error on new data is lowest in between.",
+    "description": "The figure is a plot with the following details:\n\n- **Axes:**\n  - X-axis: Labeled \"Model complexity →\"\n  - Y-axis: Labeled \"Error\"\n\n- **Curves:**\n  - **Blue Curve (Bias²):** Starts high on the left, decreases as model complexity increases.\n  - **Orange Curve (Variance):** Starts low on the left, increases as model complexity increases.\n  - **Red Curve (Expected Test Error):** U-shaped curve, initially decreases, reaches a minimum, then increases.\n  - **Dotted Line (Irreducible Noise):** Horizontal line at a constant error level.\n\n- **Annotations:**\n  - \"Best spot\" is marked with a vertical dashed line at the minimum point of the red curve (Expected Test Error).\n\n- **Legend:**\n  - Blue line labeled \"Bias²\"\n  - Orange line labeled \"Variance\"\n  - Red line labeled \"Expected Test Error\"\n  - Dotted line labeled \"Irreducible noise\"\n\n- **Numerical Values:**\n  - Y-axis ranges from 0.0 to 1.4, with increments of 0.2.\n\nThe figure illustrates the trade-off between bias and variance as model complexity increases, showing that the lowest error on new data occurs at an intermediate level of complexity."
+  },
+  {
+    "id": 7,
+    "page": 21,
+    "section": "4.1 Logistic Regression",
+    "label": "Figure 4.1.1",
+    "caption": "Figure 4.1.1. Left: the sigmoid function. Right: probability of class 1 predicted by logistic regression on two groups of points; the black line is the decision boundary at probability one half.",
+    "description": "The figure consists of two parts:\n\n**Left: Sigmoid Function Plot**\n- **Title/Label:** Sigmoid \\( \\sigma(z) = 1/(1 + e^{-z}) \\)\n- **Axes:**\n  - Horizontal axis labeled \\( z \\), ranging from -5 to 5.\n  - Vertical axis labeled, ranging from 0.0 to 1.0.\n- **Curve:**\n  - A smooth, S-shaped curve representing the sigmoid function.\n  - The curve starts near 0 at \\( z = -5 \\), passes through 0.5 at \\( z = 0 \\), and approaches 1 as \\( z \\) approaches 5.\n- **Dotted Lines:**\n  - Horizontal dotted line at \\( y = 0.5 \\).\n  - Vertical dotted line at \\( z = 0 \\).\n\n**Right: Logistic Regression Plot**\n- **Title/Label:** Logistic regression: \\( P(y = 1 \\mid \\mathbf{x}) \\)\n- **Axes:**\n  - Horizontal axis labeled \\( x_1 \\), ranging from -4 to 4.\n  - Vertical axis labeled \\( x_2 \\), ranging from -4 to 4.\n- **Data Points:**\n  - Two groups of points: blue circles and red crosses.\n- **Decision Boundary:**\n  - A black line representing the decision boundary where the probability is 0.5.\n- **Color Gradient:**\n  - Background color gradient indicating probability levels from 0.00 to 0.90.\n  - Color bar on the right side showing the probability scale.\n  - Blue shades represent lower probabilities, transitioning to red shades for higher probabilities."
+  },
+  {
+    "id": 8,
+    "page": 25,
+    "section": "5.2 Cross-Validation",
+    "label": "Figure 5.2.1",
+    "caption": "Figure 5.2.1. Five-fold cross-validation. Every example is used for validation exactly once.",
+    "description": "The figure titled \"Figure 5.2.1. Five-fold cross-validation. Every example is used for validation exactly once\" illustrates the concept of five-fold cross-validation. Here is a detailed description of the figure:\n\n- **Color Legend:**\n  - Gray bars represent the \"training fold.\"\n  - Orange bars represent the \"validation fold.\"\n\n- **Structure:**\n  - The figure is divided into five horizontal sections, each labeled as a \"Round\" (Round 1 to Round 5).\n  - Each round consists of five segments, corresponding to the five folds.\n\n- **Rounds:**\n  - **Round 1:** The first segment is orange (validation fold), and the remaining four segments are gray (training folds).\n  - **Round 2:** The second segment is orange, and the others are gray.\n  - **Round 3:** The third segment is orange, and the others are gray.\n  - **Round 4:** The fourth segment is orange, and the others are gray.\n  - **Round 5:** The fifth segment is orange, and the others are gray.\n\n- **Annotations:**\n  - Each round has a corresponding \"score\" label on the right side (score 1 to score 5).\n  - Below the rounds, there is a note: \"Cross-validation score = average of the five scores.\"\n\nThis figure visually demonstrates how each fold is used once as a validation set while the others are used for training, ensuring that every example is used for validation exactly once."
+  },
+  {
+    "id": 9,
+    "page": 27,
+    "section": "5.3 Measuring Classification Performance",
+    "label": "Figure 5.3.1",
+    "caption": "Figure 5.3.1. ROC curves for two classifiers on the same test data.",
+    "description": "The figure is a plot of ROC curves for two classifiers on the same test data. Here is a detailed description:\n\n- **Axes:**\n  - X-axis: Labeled \"False positive rate,\" ranging from 0.0 to 1.0.\n  - Y-axis: Labeled \"True positive rate,\" ranging from 0.0 to 1.0.\n\n- **Curves:**\n  - **Blue Curve:** Represents \"Logistic regression\" with an AUC of 0.86.\n  - **Orange Curve:** Represents \"k-NN (k=15)\" with an AUC of 0.95.\n  - **Dashed Gray Line:** Represents \"Random guess,\" serving as a baseline.\n\n- **Legend:**\n  - Blue line labeled \"Logistic regression (AUC=0.86).\"\n  - Orange line labeled \"k-NN (k=15) (AUC=0.95).\"\n  - Dashed gray line labeled \"Random guess.\"\n\n- **Key Observations:**\n  - The orange curve (k-NN) is above the blue curve (Logistic regression), indicating better performance.\n  - Both curves are above the dashed line, indicating better than random performance.\n\nThis figure visually compares the performance of two classifiers using ROC curves, highlighting their respective AUC values."
+  },
+  {
+    "id": 10,
+    "page": 27,
+    "section": "5.5 Diagnosing Problems",
+    "label": "Figure 5.5.1",
+    "caption": "Figure 5.5.1. Training and validation loss during training. The widening gap after the dashed line signals overfitting.",
+    "description": "The figure is a plot showing training and validation loss over epochs. Here is a detailed description:\n\n- **Axes:**\n  - The x-axis is labeled \"Epoch\" and ranges from 0 to 100.\n  - The y-axis is labeled \"Loss\" and ranges from 0.0 to 1.2.\n\n- **Curves:**\n  - There are two curves:\n    - A blue curve representing \"Training loss.\"\n    - An orange curve representing \"Validation loss.\"\n\n- **Annotations:**\n  - A vertical dashed line is present around the 80th epoch, labeled \"early stop.\"\n  - The gap between the training and validation loss curves widens after the dashed line, indicating overfitting.\n\n- **Legend:**\n  - The legend identifies the blue curve as \"Training loss\" and the orange curve as \"Validation loss.\"\n\nThe figure illustrates how the training loss continues to decrease, while the validation loss starts to increase after the dashed line, signaling overfitting."
+  },
+  {
+    "id": 11,
+    "page": 29,
+    "section": "6.1 k-Nearest Neighbours",
+    "label": "Figure 6.1.1",
+    "caption": "Figure 6.1.1. Decision regions of k-NN on two interleaved crescents. One neighbour overfits; seventy- five oversmooth.",
+    "description": "The figure consists of three plots, each illustrating decision regions for k-NN with different values of \\( k \\).\n\n1. **Left Plot (k = 1):**\n   - **Title/Label:** \\( k = 1 \\)\n   - **Data Points:** Red and blue points representing two classes.\n   - **Decision Boundary:** Highly irregular and closely follows the data points, indicating overfitting.\n   - **Background:** Alternating regions of red and blue, tightly wrapping around individual points.\n\n2. **Middle Plot (k = 15):**\n   - **Title/Label:** \\( k = 15 \\)\n   - **Data Points:** Red and blue points representing two classes.\n   - **Decision Boundary:** Smoother than \\( k = 1 \\), with less overfitting.\n   - **Background:** Larger, more coherent regions of red and blue, indicating a balance between fitting and smoothing.\n\n3. **Right Plot (k = 75):**\n   - **Title/Label:** \\( k = 75 \\)\n   - **Data Points:** Red and blue points representing two classes.\n   - **Decision Boundary:** Very smooth, with large regions of uniform color.\n   - **Background:** Predominantly large areas of red and blue, indicating oversmoothing and loss of detail.\n\nEach plot visually demonstrates how the choice of \\( k \\) affects the decision boundaries in k-NN classification, with smaller \\( k \\) leading to overfitting and larger \\( k \\) leading to oversmoothing."
+  },
+  {
+    "id": 12,
+    "page": 33,
+    "section": "7.1 Decision Trees",
+    "label": "Figure 7.1.1",
+    "caption": "Figure 7.1.1. A two-level decision tree for loan approval. Every path from the root to a leaf is a readable rule.",
+    "description": "The figure is a two-level decision tree for loan approval. Here is a detailed description:\n\n1. **Root Node:**\n   - **Condition:** \"Income above 40k?\"\n   - **Branches:**\n     - **No:** Leads to the left subtree.\n     - **Yes:** Leads to the right subtree.\n\n2. **Left Subtree (Income not above 40k):**\n   - **Node:** \"Has guarantor?\"\n   - **Branches:**\n     - **Yes:** Leads to a leaf node with the outcome \"Approve.\"\n     - **No:** Leads to a leaf node with the outcome \"Reject.\"\n\n3. **Right Subtree (Income above 40k):**\n   - **Node:** \"Debt ratio above 0.45?\"\n   - **Branches:**\n     - **Yes:** Leads to a leaf node with the outcome \"Reject.\"\n     - **No:** Leads to a leaf node with the outcome \"Approve.\"\n\nEach path from the root to a leaf represents a rule for loan approval based on the conditions specified at each node."
+  },
+  {
+    "id": 13,
+    "page": 34,
+    "section": "7.1 Decision Trees",
+    "label": "Figure 7.1.2",
+    "caption": "Figure 7.1.2. Three impurity measures for a two-class group, as the proportion of one class varies.",
+    "description": "The figure, labeled as Figure 7.1.2, illustrates three impurity measures for a two-class group as the proportion of one class varies. Here is a detailed description:\n\n- **Axes:**\n  - The x-axis is labeled \"Proportion of class 1, ρ\" and ranges from 0.0 to 1.0.\n  - The y-axis is labeled \"Impurity\" and ranges from 0.0 to 1.0.\n\n- **Curves:**\n  - **Entropy (bits):** Represented by a blue curve. It starts at (0.0, 0.0), peaks at (0.5, 1.0), and returns to (1.0, 0.0), forming a symmetric curve.\n  - **Gini x2:** Represented by an orange curve. It also starts at (0.0, 0.0), peaks at (0.5, 1.0), and returns to (1.0, 0.0), closely following the shape of the entropy curve but slightly lower.\n  - **Misclassification:** Represented by a green curve. It starts at (0.0, 0.0), peaks at (0.5, 0.5), and returns to (1.0, 0.0), forming a triangular shape.\n\n- **Legend:**\n  - The legend is located at the bottom left of the plot and includes:\n    - A blue line labeled \"Entropy (bits)\"\n    - An orange line labeled \"Gini x2\"\n    - A green line labeled \"Misclassification\"\n\nThis figure visually compares how different impurity measures change as the proportion of one class in a two-class group varies."
+  },
+  {
+    "id": 14,
+    "page": 36,
+    "section": "7.3 Support Vector Machines",
+    "label": "Figure 7.3.1",
+    "caption": "Figure 7.3.1. Left: a linear SVM with its margin (dashed) and support vectors (circled). Right: a kernel SVM drawing a curved boundary between two interleaved crescents.",
+    "description": "The figure consists of two plots side by side, each illustrating different types of Support Vector Machines (SVMs).\n\n### Left Plot: Maximum-margin hyperplane\n- **Title**: Maximum-margin hyperplane\n- **Axes**:\n  - \\( x_1 \\) axis ranging from -4 to 4\n  - \\( x_2 \\) axis ranging from -4 to 4\n- **Data Points**:\n  - Blue points clustered mostly on the left side\n  - Red points clustered mostly on the right side\n- **Hyperplane**:\n  - A solid black line representing the decision boundary\n- **Margins**:\n  - Two dashed lines parallel to the hyperplane, indicating the margin\n- **Support Vectors**:\n  - Two circled points, one from each class, lying on the dashed lines\n\n### Right Plot: RBF kernel boundary\n- **Title**: RBF kernel boundary\n- **Axes**:\n  - \\( x_1 \\) axis ranging from -1 to 2\n  - \\( x_2 \\) axis ranging from -1 to 1.5\n- **Data Points**:\n  - Blue points forming a crescent shape on the left\n  - Red points forming a crescent shape on the right\n- **Decision Boundary**:\n  - A curved black line separating the two classes\n- **Background**:\n  - Blue shading on the left side of the boundary\n  - Red shading on the right side of the boundary\n\nThis figure illustrates the difference between a linear SVM with a straight decision boundary and a kernel SVM with a nonlinear, curved decision boundary."
+  },
+  {
+    "id": 15,
+    "page": 39,
+    "section": "8.1 From Neurons to Networks",
+    "label": "Figure 8.1.1",
+    "caption": "Figure 8.1.1. A fully connected network with three inputs, two hidden layers of four units, and two outputs. Every arrow carries its own learned weight—46 parameters in all, including biases.",
+    "description": "The figure depicts a fully connected neural network with the following components:\n\n- **Inputs**: Three input nodes on the left, labeled as \"Input.\"\n- **Hidden Layers**: Two hidden layers, each containing four nodes. The first hidden layer is labeled \"Hidden 1,\" and the second is labeled \"Hidden 2.\"\n- **Outputs**: Two output nodes on the right, labeled as \"Output.\"\n\n**Connections**:\n- Each input node is connected to every node in the first hidden layer.\n- Each node in the first hidden layer is connected to every node in the second hidden layer.\n- Each node in the second hidden layer is connected to both output nodes.\n\n**Design**:\n- The nodes are represented as circles.\n- The connections between nodes are represented as arrows, indicating the direction of data flow from inputs to outputs.\n\n**Color Coding**:\n- The input nodes are colored blue.\n- The hidden layer nodes are also colored blue.\n- The output nodes are colored orange.\n\nThe figure illustrates the structure of the network, emphasizing the fully connected nature where each node in one layer is connected to every node in the subsequent layer. There are no numerical values, axes, legends, or additional annotations within the figure itself."
+  },
+  {
+    "id": 16,
+    "page": 39,
+    "section": "8.2 Activation Functions",
+    "label": "Figure 8.2.1",
+    "caption": "Figure 8.2.1. Common activation functions.",
+    "description": "The figure titled \"Figure 8.2.1. Common activation functions\" displays a plot with four different activation functions: Sigmoid, tanh, ReLU, and Leaky ReLU. Here is a detailed description:\n\n- **Axes:**\n  - The horizontal axis is labeled \\( z \\) and ranges from \\(-4\\) to \\(4\\).\n  - The vertical axis ranges from \\(-1\\) to \\(3\\).\n\n- **Curves:**\n  - **Sigmoid (blue line):** Starts near \\(0\\) for \\(z = -4\\), gradually increases, and approaches \\(1\\) as \\(z\\) increases towards \\(4\\).\n  - **tanh (orange line):** Starts at \\(-1\\) for \\(z = -4\\), increases through the origin, and approaches \\(1\\) as \\(z\\) increases towards \\(4\\).\n  - **ReLU (green line):** Starts at \\(0\\) for \\(z < 0\\), and increases linearly with a slope of \\(1\\) for \\(z \\geq 0\\).\n  - **Leaky ReLU (dashed purple line):** Similar to ReLU but with a slight negative slope for \\(z < 0\\), and increases linearly with a slope of \\(1\\) for \\(z \\geq 0\\).\n\n- **Legend:**\n  - Located in the top left corner of the plot, indicating the color and style of each activation function:\n    - Sigmoid: solid blue line\n    - tanh: solid orange line\n    - ReLU: solid green line\n    - Leaky ReLU: dashed purple line\n\nThis figure visually compares the behavior of these common activation functions across a range of input values."
+  },
+  {
+    "id": 17,
+    "page": 43,
+    "section": "9.1 Clustering",
+    "label": "Figure 9.1.1",
+    "caption": "Figure 9.1.1. k-means with three clusters. Crosses mark the centroids after 1, 2 and 10 rounds; starting from a poor position, they quickly migrate to the true groups.",
+    "description": "The figure consists of three scatter plots, each illustrating the progression of k-means clustering over different iterations. Here’s a detailed description:\n\n### General Layout\n- **Title/Caption**: \"Figure 9.1.1. k-means with three clusters. Crosses mark the centroids after 1, 2 and 10 rounds; starting from a poor position, they quickly migrate to the true groups.\"\n- **Subtitles**: \n  - \"After 1 iteration\"\n  - \"After 2 iterations\"\n  - \"After 10 iterations\"\n\n### Scatter Plots\nEach plot shows data points and centroids represented by crosses.\n\n#### After 1 Iteration\n- **Data Points**: \n  - Three distinct colors representing initial cluster assignments.\n- **Centroids**: \n  - Three large black crosses indicating the initial positions of the centroids.\n\n#### After 2 Iterations\n- **Data Points**: \n  - Same three colors, showing slight adjustments in cluster assignments.\n- **Centroids**: \n  - Three large black crosses, now moved closer to the center of their respective clusters.\n\n#### After 10 Iterations\n- **Data Points**: \n  - Same three colors, with more refined cluster assignments.\n- **Centroids**: \n  - Three large black crosses, now positioned at the center of the clusters, indicating convergence.\n\n### Observations\n- The centroids start from a poor initial position and gradually move towards the center of the true clusters over iterations.\n- The data points are distributed in a way that suggests three natural groupings, which the centroids eventually identify.\n\nThis figure visually demonstrates the iterative process of k-means clustering, highlighting how centroids adjust to minimize the within-cluster sum of squares."
+  },
+  {
+    "id": 18,
+    "page": 45,
+    "section": "9.3 Dimensionality Reduction",
+    "label": "Figure 9.3.1",
+    "caption": "Figure 9.3.1. Left: the two principal directions of correlated two-dimensional data. Right: explained variance for small images of handwritten digits; about 20 of the 64 components retain 90% of the variation.",
+    "description": "The figure consists of two parts:\n\n**Left: Principal Directions Plot**\n\n- **Title:** Principal directions\n- **Axes:**\n  - \\( x_1 \\) axis ranging from -4 to 6\n  - \\( x_2 \\) axis ranging from -2 to 4\n- **Data Points:** A scatter plot of blue points showing correlated two-dimensional data.\n- **Principal Components:**\n  - **PC1:** A red arrow indicating the first principal component direction.\n  - **PC2:** A red arrow indicating the second principal component direction, perpendicular to PC1.\n\n**Right: Scree Plot**\n\n- **Title:** Scree plot (8x8 digit images)\n- **Axes:**\n  - **X-axis:** Component, ranging from 0 to 60\n  - **Y-axis:** Explained variance ratio, ranging from 0.0 to 1.0\n- **Curves:**\n  - **Cumulative (Orange Line):** Shows the cumulative explained variance ratio.\n  - **Individual (Blue Bars):** Shows the explained variance ratio for each component.\n- **Annotations:**\n  - A horizontal dashed line at 0.9 on the Y-axis, indicating the 90% explained variance threshold.\n\nThe figure illustrates the principal component analysis (PCA) process, showing how the first few components capture most of the data's variance."
+  }
+]

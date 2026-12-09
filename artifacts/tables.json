@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "page": 6,
+    "section": "1.2 Data, Features and Targets",
+    "label": "Table 1.2.1",
+    "caption": "Table 1.2.1. A toy housing dataset. Each row is one example; the last column is the target.",
+    "markdown": "| House | Area (m²) | Bedrooms | Age (years) | Distance to centre (km) | Price ($1000) |\n|-------|-----------|----------|-------------|-------------------------|----------------|\n| 1     | 82        | 2        | 15          | 6.5                     | 210            |\n| 2     | 120       | 3        | 4           | 9.0                     | 345            |\n| 3     | 65        | 1        | 32          | 2.1                     | 190            |\n| 4     | 150       | 4        | 10          | 14.2                    | 360            |\n| 5     | 98        | 3        | 22          | 4.8                     | 268            |"
+  },
+  {
+    "id": 2,
+    "page": 7,
+    "section": "1.3 Types of Learning",
+    "label": "Table 1.3.1",
+    "caption": "Table 1.3.1. The main learning paradigms at a glance.",
+    "markdown": "| Paradigm        | Training signal                             | Typical goal                     | Example algorithms                                               |\n|------------------|--------------------------------------------|----------------------------------|----------------------------------------------------------------|\n| Supervised       | Inputs with correct labels                  | Predict labels for new cases     | Linear and logistic regression, trees, SVM, neural networks    |\n| Unsupervised     | Inputs only                                 | Discover hidden structure         | k-means, Gaussian mixtures, PCA                                 |\n| Reinforcement    | Rewards from actions                        | Maximise long-term reward        | Q-learning, policy-gradient methods                             |\n| Self-supervised  | Labels derived from the data itself        | Learn reusable representations    | Masked-word prediction, contrastive learning                   |"
+  },
+  {
+    "id": 3,
+    "page": 13,
+    "section": "2.3 Optimisation",
+    "label": "Table 2.3.1",
+    "caption": "Table 2.3.1. Optimisation methods compared.",
+    "markdown": "| Method                   | Cost per step       | Stability       | Typical use                     |\n|--------------------------|---------------------|------------------|----------------------------------|\n| Batch gradient descent    | whole dataset       | very smooth      | small, convex problems           |\n| Stochastic (SGD)         | one example         | noisy            | streaming or very large data     |\n| Mini-batch SGD           | small batch         | balanced         | standard for neural networks     |\n| SGD with momentum        | small batch         | smoother         | deep networks, long valleys      |\n| Adam                     | small batch         | robust default    | most deep-learning applications   |"
+  },
+  {
+    "id": 4,
+    "page": 18,
+    "section": "3.5 Regularisation",
+    "label": "Table 3.5.1",
+    "caption": "Table 3.5.1. Ordinary, ridge and lasso regression compared.",
+    "markdown": "|                                   | Ordinary least squares | Ridge               | Lasso                     |\n|-----------------------------------|------------------------|---------------------|---------------------------|\n| Penalty on weights                | none                   | sum of squares      | sum of absolute values     |\n| Direct formula available           | yes                    | yes                 | no                        |\n| Sets weights exactly to zero      | no                     | no                  | yes                       |\n| Handles correlated features        | poorly                 | well                | keeps one, drops others   |\n| Main benefit                      | simplicity             | stability           | feature selection          |"
+  },
+  {
+    "id": 5,
+    "page": 22,
+    "section": "4.4 Generative and Discriminative Approaches",
+    "label": "Table 4.4.1",
+    "caption": "Table 4.4.1. Generative versus discriminative classification.",
+    "markdown": "|                                   | Generative                             | Discriminative                       |\n|-----------------------------------|---------------------------------------|-------------------------------------|\n| What it learns                    | how each class produces data          | where the class boundary lies       |\n| Examples                           | Naïve Bayes, discriminant analysis    | logistic regression, SVM, neural nets |\n| With little data                  | often better                          | may overfit                         |\n| With lots of data                 | limited by its assumptions            | usually more accurate               |\n| Can create new examples           | yes                                   | no                                  |\n| Missing feature values             | handled naturally                     | need filling in first               |"
+  },
+  {
+    "id": 6,
+    "page": 25,
+    "section": "5.3 Measuring Classification Performance",
+    "label": "Table 5.3.1",
+    "caption": "Table 5.3.1. The binary confusion matrix.",
+    "markdown": "| Actual   | Predicted Positive      | Predicted Negative      |\n|----------|-------------------------|-------------------------|\n| Positive | True positive (TP)      | False negative (FN)     |\n| Negative | False positive (FP)     | True negative (TN)      |"
+  },
+  {
+    "id": 7,
+    "page": 26,
+    "section": "5.3 Measuring Classification Performance",
+    "label": "Table 5.3.2",
+    "caption": "Table 5.3.2. Classification measures derived from the confusion matrix.",
+    "markdown": "| Measure    | Calculation                     | Question answered                   |\n|------------|----------------------------------|-------------------------------------|\n| Accuracy   | (TP + TN) / all                 | What fraction is correct?           |\n| Precision  | TP / (TP + FP)                  | How reliable are the alarms?       |\n| Recall     | TP / (TP + FN)                  | How many positives were found?      |\n| Specificity| TN / (TN + FP)                  | How many negatives were cleared?    |\n| F1 score   | harmonic mean of precision and recall | Balance of the two                 |"
+  },
+  {
+    "id": 8,
+    "page": 28,
+    "section": "5.5 Diagnosing Problems",
+    "label": "Table 5.5.1",
+    "caption": "Table 5.5.1. Reading training and validation errors.",
+    "markdown": "| Training error | Validation error     | Diagnosis                     | Remedies                                                       |\n|----------------|----------------------|-------------------------------|----------------------------------------------------------------|\n| High           | High                 | Underfitting (high bias)     | richer features, more flexible model, less regularisation, longer training |\n| Low            | High                 | Overfitting (high variance)   | more data, regularisation, simpler model, early stopping, augmentation |\n| Low            | Low and close        | Good fit                     | confirm once on the test set                                   |"
+  },
+  {
+    "id": 9,
+    "page": 30,
+    "section": "6.1 k-Nearest Neighbours",
+    "label": "Table 6.1.1",
+    "caption": "Table 6.1.1. Common distance measures and where they are used.",
+    "markdown": "| Distance  | Idea                                   | Typical use                             |\n|-----------|----------------------------------------|----------------------------------------|\n| Euclidean | straight-line distance                 | continuous measurements                 |\n| Manhattan | sum of differences along each axis     | grid-like data, robustness to outliers |\n| Cosine    | difference in direction only           | documents, word and image embeddings    |\n| Hamming   | number of positions that differ        | binary codes, categorical data          |"
+  },
+  {
+    "id": 10,
+    "page": 31,
+    "section": "6.2 Naïve Bayes",
+    "label": "Table 6.2.1",
+    "caption": "Table 6.2.1. k-nearest neighbours versus Naïve Bayes.",
+    "markdown": "|                           | k-NN                       | Naïve Bayes                     |\n|---------------------------|---------------------------|----------------------------------|\n| Training effort           | none (stores data)       | one pass of counting             |\n| Prediction effort         | high (compares with all data) | very low                        |\n| Main assumption           | similar inputs, similar outputs | features independent within class |\n| Needs feature scaling     | yes                       | no                               |\n| Many features             | struggles                 | handles well                     |\n| Typical strength          | flexible boundaries       | text classification              |"
+  },
+  {
+    "id": 11,
+    "page": 35,
+    "section": "7.2 Ensemble Methods",
+    "label": "Table 7.2.1",
+    "caption": "Table 7.2.1. Bagging versus boosting.",
+    "markdown": "| How learners are trained       | Bagging / random forest         | Gradient boosting               |\n|-------------------------------|---------------------------------|---------------------------------|\n|                               | independently, in parallel      | one after another               |\n| Typical base learner          | deep trees                      | shallow trees                   |\n| Mainly reduces                | variance                        | bias                            |\n| Risk of overfitting          | low                             | higher; needs early stopping     |\n| Key settings                  | number of trees, features per split | number of trees, depth, learning rate |"
+  },
+  {
+    "id": 12,
+    "page": 36,
+    "section": "7.3 Support Vector Machines",
+    "label": "Table 7.3.1",
+    "caption": "Table 7.3.1. Common kernels.",
+    "markdown": "| Kernel                     | Effect                                      | Settings to tune         |\n|---------------------------|---------------------------------------------|--------------------------|\n| Linear                    | straight boundaries in the original space   | C only                   |\n| Polynomial                | boundaries built from feature interactions   | degree, C                |\n| Radial basis function     | smooth, flexible, local boundaries          | width (gamma), C         |"
+  },
+  {
+    "id": 13,
+    "page": 40,
+    "section": "8.2 Activation Functions",
+    "label": "Table 8.2.1",
+    "caption": "Table 8.2.1. Activation functions at a glance.",
+    "markdown": "| Name         | Output range         | Typical role and notes                                      |\n|--------------|----------------------|------------------------------------------------------------|\n| Sigmoid      | 0 to 1               | output for binary classification; saturates                 |\n| tanh         | −1 to 1              | centred on zero; saturates; common in recurrent nets       |\n| ReLU         | 0 upwards            | default for hidden layers; fast and simple                 |\n| Leaky ReLU   | all values           | small slope for negatives avoids “dead” units               |\n| Softmax      | 0 to 1, sums to 1    | output layer for multiclass classification                  |"
+  },
+  {
+    "id": 14,
+    "page": 46,
+    "section": "9.3 Dimensionality Reduction",
+    "label": "Table 9.3.1",
+    "caption": "Table 9.3.1. Summary of the unsupervised methods in this chapter.",
+    "markdown": "| Method           | Output                             | How it is fitted          | Main choice                     |\n|------------------|------------------------------------|---------------------------|----------------------------------|\n| k-means          | one cluster per example            | assign–update rounds      | number of clusters               |\n| Gaussian mixture  | membership probabilities           | expectation–maximisation  | number and shape of components   |\n| DBSCAN           | clusters of any shape, plus noise  | density search            | neighbourhood size               |\n| PCA              | compact coordinates                | eigen-decomposition       | number of components             |\n| Autoencoder      | learned compact code               | back-propagation          | size of the bottle-neck         |"
+  },
+  {
+    "id": 15,
+    "page": 47,
+    "section": "A.1 Algorithm Selection Guide",
+    "label": "Table A.1.1",
+    "caption": "Table A.1.1. A practical guide to the algorithms in this book.",
+    "markdown": "| Algorithm                     | Interpret-ability | Needs scaling | Scales to big data | Best suited for                             |\n|-------------------------------|-------------------|---------------|--------------------|---------------------------------------------|\n| Linear / logistic regression    | high              | yes           | yes                | baselines, explanation, many sparse features |\n| k-nearest neighbours           | medium            | yes           | slow               | small, low-dimensional data                  |\n| Naïve Bayes                   | medium            | no            | yes                | text classification                          |\n| Decision tree                 | high              | no            | yes                | readable rules, mixed feature types         |\n| Random forest                 | medium            | no            | yes                | robust default for tables                    |\n| Gradient boosting              | low               | no            | yes                | highest accuracy on tables                   |\n| Kernel SVM                    | low               | yes           | slow               | medium-sized, high-dimensional data          |\n| Neural network                | low               | yes           | yes                | images, audio, text, very large data        |"
+  }
+]

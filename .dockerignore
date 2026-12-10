@@ -1,0 +1,20 @@
+# Secrets & local virtual environments (never bake into image)
+.env
+.venv/
+venv/
+
+# Git & documentation/notebooks not needed in container
+.git/
+notepad/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Exclude local Windows ChromaDB and intermediate PNGs; keep artifacts/*.json
+artifacts/chroma_db/
+artifacts/tables_img/
+artifacts/figures_img/

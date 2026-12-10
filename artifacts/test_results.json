@@ -4,7 +4,7 @@
     "category": "text",
     "question": "What is overfitting according to Definition 3.3.1?",
     "expected": "Learns noise/quirks of training sample; performs well on training data, worse on new data (p.16)",
-    "answer": "According to Definition 3.3.1, overfitting is when a model learns the noise and accidental quirks of its particular training sample along with the real pattern. It performs very well on the training data but noticeably worse on new data.",
+    "answer": "According to Definition 3.3.1, a model overfits when it learns the noise and accidental quirks of its particular training sample along with the real pattern. It performs very well on the training data but noticeably worse on new data.",
     "sources": [
       {
         "section": "3.3 Flexibility, Underfitting and Overfitting",
@@ -19,7 +19,7 @@
     "category": "text",
     "question": "What is a decision boundary in logistic regression?",
     "expected": "Surface in feature space separating classes: straight line in 2D, flat plane in 3D, hyperplane in general (p.20)",
-    "answer": "The decision boundary in logistic regression is the surface in feature space that separates the regions assigned to different classes. For logistic regression, it is a straight line in two dimensions, a flat plane in three, and a hyperplane in general.",
+    "answer": "The decision boundary in logistic regression is the surface in feature space that separates the regions assigned to different classes. For logistic regression, it is a straight line in two dimensions, a flat plane in three dimensions, and a hyperplane in general. Such a classifier is called linear.",
     "sources": [
       {
         "section": "4.1 Logistic Regression",
@@ -34,7 +34,7 @@
     "category": "text",
     "question": "Why can noise never be predicted by any model?",
     "expected": "Part of target variation from measurement error/unrecorded factors/randomness; sets floor on error (p.16)",
-    "answer": "Noise is the part of a target’s variation that cannot be explained by the available features—caused by measurement error, unrecorded factors or genuine randomness. No model, however good, can predict noise; it sets a floor on achievable error.",
+    "answer": "Noise is the part of a target’s variation that cannot be explained by the available features. It is caused by measurement error, unrecorded factors, or genuine randomness. No model, however good, can predict noise because it sets a floor on achievable error.",
     "sources": [
       {
         "section": "3.2 Fitting by Least Squares",
@@ -49,7 +49,7 @@
     "category": "text",
     "question": "What does it mean if two events are conditionally independent given a third event?",
     "expected": "They become independent once that third event is known (p.11)",
-    "answer": "Two events are conditionally independent given a third event if knowing that the third event has occurred does not change the probability of the first two events occurring. In other words, once the third event is known, the occurrence of one of the first two events does not provide any additional information about the occurrence of the other.",
+    "answer": "Two events are conditionally independent given a third event if they become independent once that third event is known.",
     "sources": [
       {
         "section": "2.2 Probability and Uncertainty",
@@ -79,7 +79,7 @@
     "category": "table",
     "question": "Does ridge regression set weights to exactly zero?",
     "expected": "No, only lasso does (Table 3.5.1, p.18)",
-    "answer": "No, ridge regression does not set weights exactly to zero.",
+    "answer": "No, ridge regression does not set weights to exactly zero. It shrinks all weights smoothly towards zero but rarely sets any weight exactly to zero. Lasso regression, on the other hand, does set weights exactly to zero, which allows it to perform feature selection.",
     "sources": [
       {
         "section": "3.5 Regularisation",
@@ -92,12 +92,6 @@
         "page": 17,
         "type": "text",
         "label": ""
-      },
-      {
-        "section": "3.5 Regularisation",
-        "page": 18,
-        "type": "table",
-        "label": "Table 3.5.1"
       }
     ]
   },
@@ -106,19 +100,13 @@
     "category": "table",
     "question": "How does k-NN compare to Naïve Bayes in training effort and prediction effort?",
     "expected": "k-NN: none/stores data vs high; Naïve Bayes: one pass of counting vs very low (Table 6.2.1, p.31)",
-    "answer": "k-NN requires no training effort as it stores data, while Naïve Bayes requires one pass of counting for training. In terms of prediction effort, k-NN has high effort as it compares with all data, whereas Naïve Bayes has very low prediction effort.",
+    "answer": "In terms of training effort, k-NN requires none as it simply stores the data, whereas Naïve Bayes requires one pass of counting. For prediction effort, k-NN has high prediction effort because it compares with all data, while Naïve Bayes has very low prediction effort.",
     "sources": [
       {
         "section": "6.2 Naïve Bayes",
         "page": 31,
         "type": "table",
         "label": "Table 6.2.1"
-      },
-      {
-        "section": "6.2 Naïve Bayes",
-        "page": 31,
-        "type": "text",
-        "label": ""
       }
     ]
   },
@@ -127,7 +115,7 @@
     "category": "table",
     "question": "What is the diagnosis when both training error and validation error are high?",
     "expected": "Underfitting / high bias (Table 5.5.1, p.28)",
-    "answer": "The diagnosis when both training error and validation error are high is underfitting (high bias).",
+    "answer": "When both training error and validation error are high, the diagnosis is underfitting (high bias).",
     "sources": [
       {
         "section": "5.5 Diagnosing Problems",
@@ -148,7 +136,7 @@
     "category": "figure",
     "question": "Loan tree: income above 40k, debt ratio 0.5. Approve?",
     "expected": "No, Reject (Figure 7.1.1, p.33)",
-    "answer": "Based on the decision tree, if the income is above 40k (which it is not, since 40 is not greater than 40), we would check the debt ratio. Since the debt ratio is 0.5, which is above 0.45, the outcome would be 'Reject'. Therefore, the loan would not be approved.",
+    "answer": "For a loan applicant with an income above 40k and a debt ratio of 0.5, the decision tree described in the book would lead to a 'Reject' outcome. According to the decision tree (Figure 7.1.1), if the income is above 40k, the next condition to check is whether the debt ratio is above 0.45. Since 0.5 is indeed above 0.45, the path leads to a leaf node with the outcome 'Reject'.",
     "sources": [
       {
         "section": "7.1 Decision Trees",
@@ -169,7 +157,7 @@
     "category": "figure",
     "question": "Loan tree: income 35k and has a guarantor. Approve?",
     "expected": "Yes, Approve (Figure 7.1.1, p.33)",
-    "answer": "Yes, the loan would be approved because the income is not above 40k, but having a guarantor leads to an approval.",
+    "answer": "For an income of 35k, the decision tree first checks the condition \"Income above 40k?\". Since 35k is not above 40k, it follows the \"No\" branch to the left subtree. The next condition is \"Has guarantor?\". Since the applicant has a guarantor, it follows the \"Yes\" branch to the leaf node with the outcome \"Approve\". Therefore, the loan is approved.",
     "sources": [
       {
         "section": "7.1 Decision Trees",
@@ -190,25 +178,13 @@
     "category": "figure",
     "question": "In Figure 8.1.1, how many input nodes, hidden layers, hidden units per layer, output nodes, and total parameters are there?",
     "expected": "3 inputs, 2 hidden layers of 4 units, 2 outputs, 46 parameters (Figure 8.1.1, p.39)",
-    "answer": "In Figure 8.1.1, there are 3 input nodes, 2 hidden layers (each with 4 hidden units), 2 output nodes, and a total of 46 parameters.",
+    "answer": "In Figure 8.1.1, there are 3 input nodes, 2 hidden layers with 4 hidden units each, 2 output nodes, and a total of 46 parameters including biases.",
     "sources": [
       {
         "section": "8.1 From Neurons to Networks",
         "page": 39,
         "type": "figure",
         "label": "Figure 8.1.1"
-      },
-      {
-        "section": "8.1 From Neurons to Networks",
-        "page": 38,
-        "type": "text",
-        "label": ""
-      },
-      {
-        "section": "8.2 Activation Functions",
-        "page": 39,
-        "type": "text",
-        "label": ""
       }
     ]
   },
@@ -217,19 +193,13 @@
     "category": "figure",
     "question": "In Figure 5.2.1, how many folds are shown and how many times is each example used for validation?",
     "expected": "5 folds; every example used for validation exactly once (Figure 5.2.1, p.25)",
-    "answer": "Figure 5.2.1 shows five folds, and each example is used for validation exactly once.",
+    "answer": "In Figure 5.2.1, five folds are shown, and each example is used for validation exactly once.",
     "sources": [
       {
         "section": "5.2 Cross-Validation",
         "page": 25,
         "type": "figure",
         "label": "Figure 5.2.1"
-      },
-      {
-        "section": "5.2 Cross-Validation",
-        "page": 25,
-        "type": "text",
-        "label": ""
       }
     ]
   },
@@ -238,7 +208,7 @@
     "category": "calculation",
     "question": "House-price model: 70 m², 5 years old. Price?",
     "expected": "$179,500 / 179.5k: 40 + 2.1*70 - 1.5*5 (p.16)",
-    "answer": "The predicted price of a 70 m² house aged 5 years is $179.5 thousand.",
+    "answer": "Using the house-price model provided in the book, the price of a 70 m² house aged 5 years is predicted as follows: 40 + 2.1 * 70 - 1.5 * 5 = 179.5 thousand dollars.",
     "sources": [
       {
         "section": "3.2 Fitting by Least Squares",
@@ -253,7 +223,7 @@
     "category": "calculation",
     "question": "Using the house-price model on page 16, what is the predicted price of a 120 m² house aged 10 years?",
     "expected": "$277,000 / 277k: 40 + 2.1*120 - 1.5*10 (p.16)",
-    "answer": "The predicted price of a 120 m² house aged 10 years is 277 thousand dollars.",
+    "answer": "Using the house-price model, the predicted price of a 120 m² house aged 10 years is calculated as follows: \\(40 + 2.1 \\times 120 - 1.5 \\times 10 = 277\\) thousand dollars.",
     "sources": [
       {
         "section": "3.2 Fitting by Least Squares",
@@ -268,7 +238,7 @@
     "category": "calculation",
     "question": "Using the sigmoid formula (4.1.1), calculate sigmoid(2).",
     "expected": "~0.8808: 1 / (1 + exp(-2)) (p.20)",
-    "answer": "The value of sigmoid(2) is approximately 0.8808.",
+    "answer": "Using the sigmoid formula (4.1.1), the calculation for sigmoid(2) is as follows:\n\nsigmoid(2) = 1 / (1 + e^(-2))\n\nSubstituting the value of e (approximately 2.71828), we get:\n\nsigmoid(2) = 1 / (1 + 2.71828^(-2)) = 0.8808\n\nTherefore, sigmoid(2) is approximately 0.8808.",
     "sources": [
       {
         "section": "4.1 Logistic Regression",
@@ -289,7 +259,7 @@
     "category": "calculation",
     "question": "In the fraud detector example on page 26, calculate precision and recall if 120 are flagged, 80 are true frauds, and 100 total frauds exist.",
     "expected": "Precision=66.7% (80/120), Recall=80% (80/100) (p.26)",
-    "answer": "In the fraud detector example, the precision is approximately 67% (80 out of 120 flagged transactions are true frauds) and the recall is 80% (80 out of 100 total frauds are caught).",
+    "answer": "To calculate precision and recall for the fraud detector example:\n\n1. **Precision** is calculated as the number of true positives (TP) divided by the total number of positive predictions (TP + FP). In this case, TP = 80 and the total flagged transactions = 120. Therefore, precision = 80 / 120 = 0.6667 or 67%.\n\n2. **Recall** is calculated as the number of true positives (TP) divided by the total number of actual positives (TP + FN). Here, TP = 80 and the total actual frauds = 100. Therefore, recall = 80 / 100 = 0.8 or 80%.\n\nThese calculations match the values provided in the context: precision is 67% and recall is 80%.",
     "sources": [
       {
         "section": "5.3 Measuring Classification Performance",
